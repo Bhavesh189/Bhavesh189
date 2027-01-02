@@ -60,12 +60,6 @@ I audit open-source code for memory-safety and logic bugs, write the proof of co
 | **DocAna** | Document analysis tool |
 | **StudyTop** | Full-stack e-learning platform |
 
-## Currently
-
-- Java Backend Engineering Mastery — deep-diving Spring Boot, PostgreSQL and system design
-- Contributing security fixes to open-source projects every week
-- Preparing for Google Summer of Code
-
 ---
 
 <div align="center">
